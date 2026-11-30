@@ -50,5 +50,6 @@ jobs:
     - name: Upload Recovery
       uses: actions/upload-artifact@v4
       with:
-        path: /home/runner/work/recovery/recovery/output/*.md5
+        path: output/*.md5
         name: recovery-fastboot
+        if-no-files-found: error
